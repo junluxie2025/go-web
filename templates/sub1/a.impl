@@ -1,0 +1,7 @@
+{{define "sub1/a.impl"}}
+<html>
+  <h1>
+    sub-------{{ .title }}
+  </h1>
+</html>
+{{end}}
